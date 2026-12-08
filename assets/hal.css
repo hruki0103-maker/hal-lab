@@ -87,6 +87,15 @@ h2 { font-size: 17px; font-weight: 500; margin: 0; line-height: 1.5; text-wrap: 
 .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .facts dd { font-size: 14px; font-weight: 400; line-height: 1.6; }
 .facts .wide { grid-column: 1 / -1; }
+/* 生豆のフレーバーノート：欄の見出しと同じ小さな字で出どころを添え、本文は少し大きく */
+.flavor { margin-top: 4px; }
+.flavor-label { margin: 0; font-size: 11px; letter-spacing: 0.1em; color: var(--sub); }
+.flavor-label span { letter-spacing: 0.04em; }
+.flavor-text { margin: 2px 0 0; font-size: 15px; font-weight: 300; line-height: 1.7; overflow-wrap: anywhere; }
+.flavor-lines { margin: 6px 0 0; display: flex; flex-direction: column; gap: 6px; }
+.flavor-lines div { display: grid; grid-template-columns: 3.6em minmax(0, 1fr); gap: 8px; }
+.flavor-lines dt { font-size: 12px; color: var(--sub); line-height: 1.75; }
+.flavor-lines dd { margin: 0; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
 /* 焼いた日の環境：機械の欄と点線で分け、室温・湿度・気圧を1行に並べる */
 .env { grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px dashed var(--line); padding-top: 12px; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12px; color: var(--sub); }
